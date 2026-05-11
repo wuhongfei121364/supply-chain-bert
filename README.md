@@ -12,9 +12,9 @@
 
 ## 资源
 
-- **代码**：[github.com/wuhongfei/supply-chain-bert](https://github.com/wuhongfei/supply-chain-bert)
-- **数据集**：[huggingface.co/datasets/wuhongfei/supply-chain-triplets](https://huggingface.co/datasets/wuhongfei/supply-chain-triplets)
-- **模型权重**：[huggingface.co/wuhongfei/supply-chain-bert](https://huggingface.co/wuhongfei/supply-chain-bert)
+- **代码**：[github.com/wuhongfei121364/supply-chain-bert](https://github.com/wuhongfei121364/supply-chain-bert)
+- **数据集**：[huggingface.co/datasets/flipped121364/supply-chain-triplets](https://huggingface.co/datasets/flipped121364/supply-chain-triplets)
+- **模型权重**：[huggingface.co/flipped121364/supply-chain-bert](https://huggingface.co/flipped121364/supply-chain-bert)
 
 ## 环境
 
